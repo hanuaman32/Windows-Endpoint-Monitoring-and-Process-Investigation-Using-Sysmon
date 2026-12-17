@@ -1,0 +1,15 @@
+<Sysmon schemaversion="4.91">
+
+    <EventFiltering>
+
+        <ProcessCreate onmatch="include">
+
+            <Image condition="end with">cmd.exe</Image>
+
+            <Image condition="end with">powershell.exe</Image>
+
+        </ProcessCreate>
+
+    </EventFiltering>
+
+</Sysmon>
